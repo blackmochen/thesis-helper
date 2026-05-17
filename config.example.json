@@ -1,0 +1,60 @@
+{
+  "api_key": "your-api-key-here",
+  "api_base_url": "https://api.example.com",
+  "model": "claude-sonnet-4-6",
+  "rewrite_strength": "medium",
+  "output_suffix": "_modified",
+
+  "second_rewriter": {
+    "enabled": true,
+    "api_key": "your-second-api-key-here",
+    "api_base_url": "https://api.deepseek.com",
+    "model": "deepseek-chat"
+  },
+  "style_injection": {
+    "enabled": true,
+    "use_enhanced": true
+  },
+  "term_protection": {
+    "enabled": true,
+    "protect_acronyms": true,
+    "protect_citations": true,
+    "protect_data": true
+  },
+
+  "school_template": {
+    "body": {
+      "font_name": "宋体",
+      "font_size": 12,
+      "line_spacing": 20,
+      "first_line_indent": 0.85,
+      "space_before": 0,
+      "space_after": 0,
+      "alignment": "justify"
+    },
+    "heading1": {
+      "font_name": "黑体",
+      "font_size": 16,
+      "bold": true,
+      "space_before": 24,
+      "space_after": 6,
+      "alignment": "center"
+    },
+    "heading2": {
+      "font_name": "黑体",
+      "font_size": 14,
+      "bold": true,
+      "space_before": 12,
+      "space_after": 6,
+      "alignment": "left"
+    },
+    "heading3": {
+      "font_name": "黑体",
+      "font_size": 12,
+      "bold": true,
+      "space_before": 6,
+      "space_after": 0,
+      "alignment": "left"
+    }
+  }
+}

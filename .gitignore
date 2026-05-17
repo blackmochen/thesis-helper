@@ -1,0 +1,28 @@
+# API keys and secrets
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files
+*_modified.docx
+*_modified.txt
+
+# IDE
+.vscode/
+.idea/
